@@ -1,2 +1,5 @@
 .vscode/
 *.dat
+*tests/
+test.sh
+src/SerializationUtils_sample.cpp
